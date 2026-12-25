@@ -1,0 +1,155 @@
+{
+  "diagram_descent": {
+    "F4_isomorphisms": 648,
+    "diagram_pairs": 81,
+    "isomorphic_pairs": 45,
+    "preserving_F2": 54
+  },
+  "dual_numbers": [
+    {
+      "a": 1,
+      "p": 2,
+      "preserving_character_subgroup": 1,
+      "scalar_automorphisms": 2
+    },
+    {
+      "a": 2,
+      "p": 2,
+      "preserving_character_subgroup": 2,
+      "scalar_automorphisms": 8
+    },
+    {
+      "a": 3,
+      "p": 2,
+      "preserving_character_subgroup": 4,
+      "scalar_automorphisms": 32
+    },
+    {
+      "a": 1,
+      "p": 3,
+      "preserving_character_subgroup": 2,
+      "scalar_automorphisms": 6
+    },
+    {
+      "a": 2,
+      "p": 3,
+      "preserving_character_subgroup": 6,
+      "scalar_automorphisms": 54
+    },
+    {
+      "a": 1,
+      "p": 5,
+      "preserving_character_subgroup": 4,
+      "scalar_automorphisms": 20
+    },
+    {
+      "a": 1,
+      "p": 7,
+      "preserving_character_subgroup": 6,
+      "scalar_automorphisms": 42
+    }
+  ],
+  "precision": {
+    "counts": {
+      "H2_intersections": 60,
+      "integer_smith_forms": 180,
+      "p_division_steps": 1300,
+      "perturbations_mod_p_to_2a": 180,
+      "rational_transfer_solves": 600,
+      "tensors": 300,
+      "unimodular_input_changes": 60
+    },
+    "sharp_pairs": [
+      {
+        "H2_orders": [
+          2,
+          1
+        ],
+        "a": 1,
+        "common_precision": 1,
+        "p": 2
+      },
+      {
+        "H2_orders": [
+          4,
+          2
+        ],
+        "a": 2,
+        "common_precision": 3,
+        "p": 2
+      },
+      {
+        "H2_orders": [
+          8,
+          4
+        ],
+        "a": 3,
+        "common_precision": 5,
+        "p": 2
+      },
+      {
+        "H2_orders": [
+          16,
+          8
+        ],
+        "a": 4,
+        "common_precision": 7,
+        "p": 2
+      },
+      {
+        "H2_orders": [
+          3,
+          1
+        ],
+        "a": 1,
+        "common_precision": 1,
+        "p": 3
+      },
+      {
+        "H2_orders": [
+          9,
+          3
+        ],
+        "a": 2,
+        "common_precision": 3,
+        "p": 3
+      },
+      {
+        "H2_orders": [
+          27,
+          9
+        ],
+        "a": 3,
+        "common_precision": 5,
+        "p": 3
+      },
+      {
+        "H2_orders": [
+          5,
+          1
+        ],
+        "a": 1,
+        "common_precision": 1,
+        "p": 5
+      },
+      {
+        "H2_orders": [
+          25,
+          5
+        ],
+        "a": 2,
+        "common_precision": 3,
+        "p": 5
+      },
+      {
+        "H2_orders": [
+          7,
+          1
+        ],
+        "a": 1,
+        "common_precision": 1,
+        "p": 7
+      }
+    ]
+  }
+}

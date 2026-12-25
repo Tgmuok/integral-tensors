@@ -1,0 +1,14 @@
+{
+  "matchings": {
+    "matching_lattices": 90,
+    "matching_loss_differences": 21,
+    "matching_transfer_equations": 24
+  },
+  "orders": {
+    "adelic_bounds": 60,
+    "edge_price_bounds": 675,
+    "negative_exponent_transitions": 11508,
+    "tensor_coefficients_reconstructed": 25236
+  },
+  "smith_layer_tests": 24
+}

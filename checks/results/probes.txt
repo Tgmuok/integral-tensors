@@ -1,0 +1,5 @@
+p=2, edges ((1, 2), (3, 4)) cokernel order 4
+p=2, edges ((1, 3), (2, 4)) cokernel order 16
+Matching checks: 144 lattices and 729 inclusions
+Truncated content checks: 768
+Height-one 2x2x2: 594 distinct tests; 3280 distinct signatures modulo overall sign

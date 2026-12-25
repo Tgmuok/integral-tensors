@@ -1,0 +1,64 @@
+{
+  "jets": {
+    "alternating_terms": 8,
+    "first_matching": "-9/32",
+    "quadratic_difference": "1/8",
+    "second_matching": "-5/32",
+    "width_multisets": 1715
+  },
+  "quadratic": {
+    "content_norm": 2,
+    "cylinder_log_coefficients": {
+      "2": "1/4",
+      "3": "1/4"
+    },
+    "normalized_determinant_norm": 6,
+    "rescalings": 80
+  },
+  "threshold": {
+    "limiting_slope_in_units_of_log2": "1/2",
+    "maximum_over_first_100_powers": 0.370723534,
+    "selected_scores_in_units_of_log2": [
+      [
+        4,
+        1,
+        0.1998001726
+      ],
+      [
+        64,
+        24,
+        0.3489905445
+      ],
+      [
+        324,
+        135,
+        0.4124528082
+      ],
+      [
+        1024,
+        448,
+        0.4370633893
+      ],
+      [
+        2500,
+        1125,
+        0.4499701809
+      ],
+      [
+        5184,
+        2376,
+        0.4583320237
+      ],
+      [
+        9604,
+        4459,
+        0.4642856778
+      ],
+      [
+        16384,
+        7680,
+        0.4687499994
+      ]
+    ]
+  }
+}

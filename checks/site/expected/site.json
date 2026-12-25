@@ -1,0 +1,19 @@
+{
+  "cohomology": {
+    "complex_modulus_pairs": 454,
+    "constant_coefficient_orders": 2394,
+    "integral_torsion_orders": 4788,
+    "integral_zero_composites": 1940,
+    "projective_plane_cases": 3
+  },
+  "direct_enumeration": 160,
+  "lattices": {
+    "complexes": {
+      "2": 5,
+      "3": 19,
+      "4": 167
+    },
+    "contraction_images": 5306,
+    "nested_tests": 22482
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "annihilators": [
+    {
+      "budget_cases": 126,
+      "degrees": [
+        2
+      ],
+      "ideals": 2,
+      "nonprincipal": 0,
+      "nonzero_layers": 3,
+      "p": 2,
+      "quotient_products": 48,
+      "strict_drops": 126
+    },
+    {
+      "budget_cases": 189,
+      "degrees": [
+        3
+      ],
+      "ideals": 3,
+      "nonprincipal": 0,
+      "nonzero_layers": 6,
+      "p": 3,
+      "quotient_products": 4374,
+      "strict_drops": 189
+    },
+    {
+      "budget_cases": 252,
+      "degrees": [
+        4
+      ],
+      "ideals": 4,
+      "nonprincipal": 0,
+      "nonzero_layers": 9,
+      "p": 2,
+      "quotient_products": 2304,
+      "strict_drops": 252
+    },
+    {
+      "budget_cases": 378,
+      "degrees": [
+        2,
+        2
+      ],
+      "ideals": 6,
+      "nonprincipal": 1,
+      "nonzero_layers": 12,
+      "p": 2,
+      "quotient_products": 3072,
+      "strict_drops": 378
+    }
+  ],
+  "gaussian": [
+    {
+      "accepted": 30,
+      "candidate_pairs": 240,
+      "new_depth": 1,
+      "old_modulus": 2
+    },
+    {
+      "accepted": 60,
+      "candidate_pairs": 3840,
+      "new_depth": 2,
+      "old_modulus": 2
+    },
+    {
+      "accepted": 1920,
+      "candidate_pairs": 983040,
+      "new_depth": 3,
+      "old_modulus": 4
+    }
+  ],
+  "interpolation": [
+    {
+      "basis_tuples": 140,
+      "cases": 12,
+      "field_order": 16
+    },
+    {
+      "basis_tuples": 56,
+      "cases": 9,
+      "field_order": 9
+    }
+  ],
+  "sparse": [
+    {
+      "accepted": 2,
+      "candidate_pairs": 2,
+      "modulus": 2,
+      "omitted_test_witnesses": 0,
+      "pivots": 1,
+      "shape": [
+        1,
+        1
+      ],
+      "sources": 1
+    },
+    {
+      "accepted": 30,
+      "candidate_pairs": 240,
+      "modulus": 2,
+      "omitted_test_witnesses": 96,
+      "pivots": 32,
+      "shape": [
+        2,
+        2
+      ],
+      "sources": 15
+    },
+    {
+      "accepted": 240,
+      "candidate_pairs": 6480,
+      "modulus": 3,
+      "omitted_test_witnesses": 648,
+      "pivots": 216,
+      "shape": [
+        2,
+        2
+      ],
+      "sources": 80
+    },
+    {
+      "accepted": 960,
+      "candidate_pairs": 61440,
+      "modulus": 4,
+      "omitted_test_witnesses": 1536,
+      "pivots": 512,
+      "shape": [
+        2,
+        2
+      ],
+      "sources": 240
+    },
+    {
+      "accepted": 510,
+      "candidate_pairs": 65280,
+      "modulus": 2,
+      "omitted_test_witnesses": 7168,
+      "pivots": 1024,
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "sources": 255
+    },
+    {
+      "accepted": 126,
+      "candidate_pairs": 4032,
+      "modulus": 2,
+      "omitted_test_witnesses": 960,
+      "pivots": 192,
+      "shape": [
+        1,
+        2,
+        3
+      ],
+      "sources": 63
+    }
+  ]
+}

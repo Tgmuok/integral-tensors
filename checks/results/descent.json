@@ -1,0 +1,144 @@
+{
+  "chunk_projection": {
+    "block_schedules": 225,
+    "expanded_terms": 18180
+  },
+  "errors_caught_by_examples": {
+    "distinguishing_new_input": "x=1+i, y=1",
+    "ramified_old_input_pairs": 64,
+    "rebuilt_stalk_size": 81,
+    "scalar_extension_stalk_size": 9
+  },
+  "fixed_marginal": {
+    "exceptional_path": "000...",
+    "inequalities_checked": 91,
+    "limiting_mass": 0
+  },
+  "fixed_prime": {
+    "accepted_matrices": 90,
+    "change_of_modulus_identities": 26250,
+    "parameter_bounds": 450,
+    "scale_checks": 450
+  },
+  "gaussian_height": {
+    "archimedean_equalities": 2688,
+    "distinct_determinants": 444,
+    "nonsingular": 382976,
+    "prime_weight_checks": 23976
+  },
+  "old_grid_checks": [
+    {
+      "e": 1,
+      "f": 2,
+      "j": 1,
+      "old_modulus": 3,
+      "p": 3,
+      "primitive_A_all_B": 524880,
+      "ring_order": 9,
+      "unique_tests": 33
+    },
+    {
+      "e": 2,
+      "f": 1,
+      "j": 2,
+      "old_modulus": 2,
+      "p": 2,
+      "primitive_A_all_B": 3840,
+      "ring_order": 4,
+      "unique_tests": 10
+    },
+    {
+      "e": 2,
+      "f": 1,
+      "j": 3,
+      "old_modulus": 4,
+      "p": 2,
+      "primitive_A_all_B": 983040,
+      "ring_order": 8,
+      "unique_tests": 82
+    },
+    {
+      "e": 1,
+      "f": 1,
+      "j": 1,
+      "old_modulus": 5,
+      "p": 5,
+      "primitive_A_all_B": 390000,
+      "ring_order": 5,
+      "unique_tests": 145
+    }
+  ],
+  "orbit_exposure": {
+    "ordered_pairs": 545,
+    "separated": 320
+  },
+  "original_example": {
+    "by_matching": [
+      {
+        "H_over_log2": 6,
+        "cut_counts": {
+          "0": 6,
+          "1": 16,
+          "2": 8
+        },
+        "match": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      },
+      {
+        "H_over_log2": 8,
+        "cut_counts": {
+          "0": 6,
+          "1": 16,
+          "2": 8
+        },
+        "match": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ]
+      }
+    ],
+    "cut_prime_checks": 120
+  },
+  "scope": "Exact arithmetic over finite sets of test cases.",
+  "total_pairs": 1901760,
+  "trace_forms": {
+    "gaussian_idempotent_components": 248
+  },
+  "weighted_projection": {
+    "depths": 30,
+    "examples": [
+      {
+        "depth": 1,
+        "projected_determinant": -5,
+        "r": 2
+      },
+      {
+        "depth": 2,
+        "projected_determinant": -50,
+        "r": 7
+      },
+      {
+        "depth": 3,
+        "projected_determinant": -3250,
+        "r": 57
+      }
+    ],
+    "optimal_lift_rank": 1,
+    "projected_rank": 2,
+    "source_rank": 1
+  }
+}

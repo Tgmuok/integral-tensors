@@ -1,0 +1,23 @@
+{
+  "basic_cover_tests": 4608,
+  "equal_lines": {
+    "arrows": 269,
+    "base_changes": 15765,
+    "composition_tests": 84,
+    "covers": 744,
+    "descent_equalizers": 1488,
+    "objects": 17,
+    "order_Q_of_entire_space": 2,
+    "scalar_integrality_checks": 726
+  },
+  "independent_lines": {
+    "arrows": 250,
+    "base_changes": 14298,
+    "composition_tests": 83,
+    "covers": 683,
+    "descent_equalizers": 1366,
+    "objects": 16,
+    "order_Q_of_entire_space": 1,
+    "scalar_integrality_checks": 665
+  }
+}

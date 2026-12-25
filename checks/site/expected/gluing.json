@@ -1,0 +1,130 @@
+{
+  "gluing": [
+    {
+      "arrows": 11,
+      "candidate_permutations": 2,
+      "compositions": 27,
+      "functors": 2,
+      "generic_points": 1,
+      "identity_lifts_up_to_isomorphism": 1,
+      "maximum_natural_automorphisms": 1,
+      "n": 2,
+      "natural_isomorphisms": 4
+    },
+    {
+      "arrows": 16,
+      "candidate_permutations": 4,
+      "compositions": 42,
+      "functors": 4,
+      "generic_points": 2,
+      "identity_lifts_up_to_isomorphism": 2,
+      "maximum_natural_automorphisms": 1,
+      "n": 2,
+      "natural_isomorphisms": 8
+    },
+    {
+      "arrows": 13,
+      "candidate_permutations": 6,
+      "compositions": 42,
+      "functors": 3,
+      "generic_points": 1,
+      "identity_lifts_up_to_isomorphism": 1,
+      "maximum_natural_automorphisms": 1,
+      "n": 3,
+      "natural_isomorphisms": 9
+    },
+    {
+      "arrows": 19,
+      "candidate_permutations": 36,
+      "compositions": 65,
+      "functors": 9,
+      "generic_points": 2,
+      "identity_lifts_up_to_isomorphism": 3,
+      "maximum_natural_automorphisms": 1,
+      "n": 3,
+      "natural_isomorphisms": 27
+    },
+    {
+      "arrows": 15,
+      "candidate_permutations": 24,
+      "compositions": 61,
+      "functors": 4,
+      "generic_points": 1,
+      "identity_lifts_up_to_isomorphism": 1,
+      "maximum_natural_automorphisms": 1,
+      "n": 4,
+      "natural_isomorphisms": 16
+    },
+    {
+      "arrows": 22,
+      "candidate_permutations": 576,
+      "compositions": 94,
+      "functors": 16,
+      "generic_points": 2,
+      "identity_lifts_up_to_isomorphism": 4,
+      "maximum_natural_automorphisms": 1,
+      "n": 4,
+      "natural_isomorphisms": 64
+    },
+    {
+      "arrows": 17,
+      "candidate_permutations": 120,
+      "compositions": 84,
+      "functors": 5,
+      "generic_points": 1,
+      "identity_lifts_up_to_isomorphism": 1,
+      "maximum_natural_automorphisms": 1,
+      "n": 5,
+      "natural_isomorphisms": 25
+    },
+    {
+      "arrows": 25,
+      "candidate_permutations": 14400,
+      "compositions": 129,
+      "functors": 25,
+      "generic_points": 2,
+      "identity_lifts_up_to_isomorphism": 5,
+      "maximum_natural_automorphisms": 1,
+      "n": 5,
+      "natural_isomorphisms": 125
+    }
+  ],
+  "mixed_diagrams": [
+    {
+      "fixed_group_functors": 16,
+      "generic_points": 1,
+      "identity_lift_classes": 1,
+      "kernels": "equal",
+      "size_of_each_orbit": 16
+    },
+    {
+      "fixed_group_functors": 16,
+      "generic_points": 1,
+      "identity_lift_classes": 1,
+      "kernels": "distinct",
+      "size_of_each_orbit": 16
+    },
+    {
+      "fixed_group_functors": 64,
+      "generic_points": 2,
+      "identity_lift_classes": 4,
+      "kernels": "equal",
+      "size_of_each_orbit": 16
+    },
+    {
+      "fixed_group_functors": 64,
+      "generic_points": 2,
+      "identity_lift_classes": 4,
+      "kernels": "distinct",
+      "size_of_each_orbit": 16
+    }
+  ],
+  "rational_centroid_dimensions": {
+    "0": 3,
+    "1": 1,
+    "14348907": 1,
+    "1953125": 1,
+    "2": 1,
+    "2147483648": 1
+  }
+}

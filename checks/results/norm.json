@@ -1,0 +1,20 @@
+{
+  "cubic": {
+    "basis_checks": 132,
+    "cofactor_entries_in_cubic": 64,
+    "field": "Q(a), a^3=2",
+    "galois_group": "S3",
+    "norm_entries_rational": 512,
+    "norm_factorization_entries": 512,
+    "ranks_mod_31": [
+      4,
+      8,
+      8
+    ]
+  },
+  "ratios": {
+    "exact_moments": 83511,
+    "first_mean_insufficient": 3900,
+    "formal_lists": 11439
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "finite_marks": [
+    {
+      "composed_map_pairs": 256,
+      "double_annihilators": 5,
+      "form_pairs": 256,
+      "isomorphic_pairs": 16,
+      "marked_submodules": 5,
+      "modulus": 2,
+      "pairs_with_nonprimitive_first_form": 16,
+      "pullbacks": 144
+    },
+    {
+      "composed_map_pairs": 6561,
+      "double_annihilators": 6,
+      "form_pairs": 6561,
+      "isomorphic_pairs": 161,
+      "marked_submodules": 6,
+      "modulus": 3,
+      "pairs_with_nonprimitive_first_form": 81,
+      "pullbacks": 729
+    },
+    {
+      "composed_map_pairs": 65536,
+      "double_annihilators": 15,
+      "form_pairs": 65536,
+      "isomorphic_pairs": 496,
+      "marked_submodules": 15,
+      "modulus": 4,
+      "pairs_with_nonprimitive_first_form": 4096,
+      "pullbacks": 2304
+    }
+  ],
+  "nonsplit_pencil": {
+    "checked_depths": 32,
+    "prime": 7
+  }
+}

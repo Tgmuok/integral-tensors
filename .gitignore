@@ -1,0 +1,20 @@
+# Local LaTeX builds
+/build/
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+/paper/main.pdf
+
+# Local Python and editor files
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+*.swp
+*~

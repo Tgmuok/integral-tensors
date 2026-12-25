@@ -1,0 +1,85 @@
+{
+  "nilpotent_checks": [
+    {
+      "degree_product": [
+        2
+      ],
+      "graded_budget_checks": 15,
+      "linear_coefficients": 60,
+      "monomial_products": 30,
+      "nilpotence_index": 2,
+      "p": 2
+    },
+    {
+      "degree_product": [
+        3
+      ],
+      "graded_budget_checks": 15,
+      "linear_coefficients": 360,
+      "monomial_products": 120,
+      "nilpotence_index": 3,
+      "p": 3
+    },
+    {
+      "degree_product": [
+        4
+      ],
+      "graded_budget_checks": 15,
+      "linear_coefficients": 1360,
+      "monomial_products": 340,
+      "nilpotence_index": 4,
+      "p": 2
+    },
+    {
+      "degree_product": [
+        2,
+        2
+      ],
+      "graded_budget_checks": 15,
+      "linear_coefficients": 1360,
+      "monomial_products": 340,
+      "nilpotence_index": 3,
+      "p": 2
+    },
+    {
+      "degree_product": [
+        3,
+        3
+      ],
+      "graded_budget_checks": 15,
+      "linear_coefficients": 7371,
+      "monomial_products": 819,
+      "nilpotence_index": 5,
+      "p": 3
+    }
+  ],
+  "pencil": {
+    "conjugate_in_orbit": false,
+    "distinct_ratios": 6,
+    "ordered_cross_ratio_tests": 24,
+    "trace_entries": 256
+  },
+  "regular_covers": {
+    "cyclic_permutation_modules": 66
+  },
+  "seeds": {
+    "seed_and_remainder_regroupings": 4218
+  },
+  "signed_digits": {
+    "dyadic_row_pairs": 1225,
+    "signed_row_products": 34225
+  },
+  "sparse_errors": {
+    "low_tails_with_sum_of_absolute_values_above_one": 360,
+    "patterns": 66429,
+    "prescribed_length_lists": 363
+  },
+  "trace_tests": {
+    "false_positives_if_integer_counts_reduced_mod_2_or_3": 1991,
+    "formal_gap_multisets": 3431,
+    "maximum_degree": 7,
+    "nonnegative_trace_with_negative_gap": 1494,
+    "shifted_characteristic_polynomials": 6735,
+    "singular_shifted_matrices": 5020
+  }
+}

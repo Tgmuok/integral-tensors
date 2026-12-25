@@ -1,0 +1,8 @@
+PASS  site
+PASS  descent
+PASS  reconstruction
+PASS  gluing
+PASS  lifts
+PASS  order_lifts
+PASS  examples
+All finite checks reproduced their recorded outputs.
