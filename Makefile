@@ -4,7 +4,7 @@ FLAGS := -halt-on-error -file-line-error -interaction=nonstopmode
 
 # Pin the clock for this edition. Run from the build directory so that
 # the input filename is always main.tex, including in the PDF trailer.
-export SOURCE_DATE_EPOCH := 1798243200
+export SOURCE_DATE_EPOCH := 1798329600
 export FORCE_SOURCE_DATE := 1
 export TZ := UTC
 
@@ -27,6 +27,11 @@ example:
 	$(PYTHON) -B examples/matchings.py
 
 check: example
+	$(PYTHON) -B examples/coefficients.py
+	$(PYTHON) -B examples/relative_groups.py
+	$(PYTHON) -B examples/relative_stages.py
+	$(PYTHON) -B examples/minimal_ranks.py
+	$(PYTHON) -B examples/cut_prices.py
 	$(PYTHON) -B checks/verify.py
 
 clean:

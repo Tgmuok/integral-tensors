@@ -27,9 +27,20 @@ Run `python3 -B checks/probes.py` to reproduce the two matchings in the [main RE
 | [descent.py](descent.py) | §§11–12, 17, 21, 25, 29–31 | Ramification, field projections, place weights, heights and the fixed-prime calculation |
 | [kernels_and_layers.py](kernels_and_layers.py) | §§11–12, 16 | Triangular bases, omitted tests, Gaussian integers, annihilator quotients and interpolation |
 
+## Parts VII and VIII
+
+The [additional coefficient calculations](../examples/coefficients.py) check the finite constructions in Sections 34 to 42. Run them separately with Python 3.9 or later, or run all the calculations with `make check` from the repository root.
+
+* [Minimum ranks](../examples/minimal_ranks.py) checks Theorem 34.7 against the original transfer equations on cubes of dimensions one to three, a family of three lines, and a chain. It checks integral output surjectivity by Smith reduction.
+* [Relative groups](../examples/relative_groups.py) builds normalized group cochains over the integers and forms the full cochain cone, including examples with a common proper column (Theorems 35.5 and 37.8). It also tests the inversion of the order formulas and the necessity examples, verifies the capped exponent lists and sharp price ratios in Proposition 37.10, and computes the integral lattice of minors in Corollary 42.5.
+
+* [Finite stages and sampling](../examples/relative_stages.py) compares cohomology in degrees two and three of the full closed category cone with the shifted inflation cone in Theorem 35.5. It tests two actions on a two-dimensional vector space over the field of order two and three maps from the first experiment. It checks the finite label calculation before applying the section functor of Corollary 37.11, and enumerates the sampling patterns in the relative cohomology example of Appendix C.
+
+* [Global groups and cuts](../examples/cut_prices.py) enumerates labelled degree collisions and checks incidence ranks separately. It computes Smith forms and operator spaces in the examples of Sections 37.7 and 37.8. It includes the two triangles in the proof of Corollary 37.13, the small counterexample to recovery in Proposition 37.15 and the transfer calculation for a matched pair of Bronder.
+
 ## Appendix C
 
-The seven calculations in [Appendix C](../paper/main.tex#L9890) use the following scripts.
+The nine calculations in [Appendix C](../paper/main.tex#L14484) use the following scripts.
 
 | Calculation | Script |
 | --- | --- |
@@ -40,5 +51,7 @@ The seven calculations in [Appendix C](../paper/main.tex#L9890) use the followin
 | Nilpotent terms | [moments_and_blocks.py](moments_and_blocks.py) |
 | Annihilator quotients | [kernels_and_layers.py](kernels_and_layers.py) |
 | Order of summation | [moments_and_blocks.py](moments_and_blocks.py) |
+| Relative cohomology and sampling | [../examples/relative_stages.py](../examples/relative_stages.py) |
+| Selecting outputs | [../examples/cut_prices.py](../examples/cut_prices.py) |
 
 The moment calculation uses formal lists of real gaps. The cubic example compares tensor entries exactly in characteristic zero and checks nonvanishing of a determinant by reduction modulo 31. The layer calculations use truncated polynomial rings. The fields of orders 9 and 16 supply interpolation nodes for the multiplication maps.
