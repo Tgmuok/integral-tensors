@@ -1,4 +1,4 @@
-"""Lattices, pullback cokernels and bounded tests in Sections 9–12."""
+"""Lattices, pullback cokernels and bounded tests in Sections 9–13."""
 from itertools import product, combinations
 from math import gcd, prod
 

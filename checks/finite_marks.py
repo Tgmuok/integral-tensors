@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact checks for marked input maps in Section 12 (standard library)."""
+"""Exact checks for marked input maps in Section 13 (standard library)."""
 from itertools import product
 from math import gcd
 from random import Random

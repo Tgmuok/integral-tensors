@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tests for §§22, 27, 30 and 31. Algebraic checks use integers and fractions."""
+"""Tests for §§23, 28, 31 and 32. Algebraic checks use integers and fractions."""
 from fractions import Fraction as F
 from itertools import combinations, combinations_with_replacement, product
 from math import gcd, log, comb, exp

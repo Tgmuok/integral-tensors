@@ -1,10 +1,10 @@
 PDFLATEX ?= pdflatex
 PYTHON ?= python3
-FLAGS := -halt-on-error -file-line-error -interaction=nonstopmode
+FLAGS := -no-shell-escape -halt-on-error -file-line-error -interaction=nonstopmode
 
 # Pin the clock for this edition. Run from the build directory so that
 # the input filename is always main.tex, including in the PDF trailer.
-export SOURCE_DATE_EPOCH := 1798329600
+export SOURCE_DATE_EPOCH := 1798416000
 export FORCE_SOURCE_DATE := 1
 export TZ := UTC
 
@@ -33,6 +33,14 @@ check: example
 	$(PYTHON) -B examples/minimal_ranks.py
 	$(PYTHON) -B examples/cut_prices.py
 	$(PYTHON) -B checks/verify.py
+	$(PYTHON) -B checks/local_windows.py
+	$(PYTHON) -B checks/geometric_tests.py
+	$(PYTHON) -B checks/rectangle_tests.py
+	$(PYTHON) -B checks/profiles.py
+	$(PYTHON) -B checks/jets.py
+	$(PYTHON) -B checks/line_tests.py
+	$(PYTHON) -B checks/positive_line.py
+	$(PYTHON) -B checks/mixed_line.py
 
 clean:
 	@rm -f build/main.tex build/main.aux build/main.log build/main.out \

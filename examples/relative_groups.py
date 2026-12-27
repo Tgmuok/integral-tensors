@@ -228,7 +228,7 @@ def test_recovery():
 
 
 def test_minors():
-    """Section 42. Determine the ideal of maximal minors as a Z-lattice."""
+    """Section 43. Determine the ideal of maximal minors as a Z-lattice."""
     def mul(x, y):
         a, b = x
         c, d = y

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pure zeros, omitted tests and annihilator quotients in Sections 11, 12 and 16.
+"""Pure zeros, omitted tests and annihilator quotients in Sections 12, 13 and 17.
 The finite rings model the layers of the error ideal."""
 from itertools import product, combinations_with_replacement
 from functools import lru_cache

@@ -242,7 +242,7 @@ def group_counts():
 
 
 def matrices():
-    # Exact calculation of the two quadratic tests in Example 4.2.
+    # Exact calculation of the two quadratic tests in Example 16.2.
     def mul(x,y):
         a,b=x
         c,d=y

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tests in Sections 35 and 37 using the finite category itself.
+"""Tests in Sections 36 and 38 using the finite category itself.
 
 The first check uses the category nerve over the closed point for
 A=diag(1,2), T_A(x,y)=yAx, over Z_(2). The coefficients are extended

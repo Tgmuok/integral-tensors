@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Finite checks on outputs, transfer algebras and prices in Sections 37.7 and 37.8.
+"""Finite checks on outputs, transfer algebras and prices in Sections 38.7 and 38.8.
 
 The graph test compares all labelled degree-vector collisions with a separate
 simple-cycle enumeration. The tensor checks use integral flattenings and linear
@@ -218,7 +218,7 @@ def check_common():
         for i, j in combinations(range(3), 2):
             assert transfer_dimension(T, q+1, (i, j)) == 1
     assert {idx: x*M**idx.count(0) for idx, x in A.items()} == {idx: M*x for idx, x in B.items()}
-    # Check Lemma 37.16 with the common tensor diag(1,2) in three legs.
+    # Check Lemma 38.16 with the common tensor diag(1,2) in three legs.
     X = {(0, 0, 0): 1, (1, 1, 1): 2}
     for T in (A, B):
         Z = tensor_product_at_sites(X, T, q+1)

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Reproduce the two matching examples in Sections 8, 9, 31 and 32."""
+"""Reproduce the two matching examples in Sections 8, 9, 32 and 33."""
 
 import argparse
 from fractions import Fraction

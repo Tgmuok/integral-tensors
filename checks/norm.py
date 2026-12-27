@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Checks for the norm, common denominators and the power mean in §§15, 17 and 19."""
+"""Checks for the norm, common denominators and the power mean in §§16, 18 and 20."""
 from itertools import combinations_with_replacement, product
 from math import comb, prod
 from functools import lru_cache
