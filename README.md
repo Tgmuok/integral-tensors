@@ -6,7 +6,7 @@
 
 ## How many digits does a tensor need?
 
-For the matrix $\operatorname{diag}(1,2)$ the geometric cost is $\log 2$. At the prime 2 the local price at scale one is $\log(3/2)$. On the $N$th tensor power, the two quantities require different cutoffs. The local price needs approximately $N/3$ digits. The geometric cost needs $N/2$.
+For the matrix $\mathrm{diag}(1,2)$, the geometric cost is $\log 2$. At the prime 2 the local price at scale one is $\log(3/2)$. On the tensor product of $N$ copies, the two quantities require different cutoffs. The local price needs approximately $N/3$ digits. The geometric cost needs $N/2$.
 
 The paper asks for the corresponding precision when the tensor has many legs. Two choices affect what its cohomology records.
 
@@ -17,7 +17,7 @@ For a scalar form with $\ell$ inputs over a local ring of integers of ramificati
 
 $$
 \frac{1}{f}\log_p\lvert\mathsf A^{\ell}_{n,j}(T,W)\rvert
-   =\min\{a_T(W),e\,m(n,j)\}.
+   =\min(a_T(W), e\cdot m(n,j)).
 $$
 
 For the standard Tate lattice on the upper edge of height $1/p$, a budget of $j$ gives $pj+O(1)$ digits at sufficiently high precision. In the matrix example the critical budgets per copy are $1/6$ and $1/4$. The [graph in Example 71.4](paper/main.tex#L23159) shows where the first price stops growing.
@@ -90,7 +90,7 @@ A second calculation uses the positive Hodge–Tate row. Take the degree-three g
 
 At $p=3$ both tensor squares vanish. For the mixed tensor on an edge of height $1/3$, the two vanishing tests are $j\ge 1/6$ and $j>1/3$ ([Corollary 69.11](paper/main.tex#L22567)). At height $1/4$ both give $j\ge 1/6$.
 
-For every odd prime and every constant height $0<H<1$ on inertia, [Theorem 69.12](paper/main.tex#L22612) gives the orders of all level-one characters. For the simultaneous mask test let $C$ be the real numbers in $[0,1]$ having a fractional base-$p$ expansion with digits at most $p-2$. The two infima are
+For every odd prime and every constant height $0<H<1$ on inertia, [Theorem 69.12](paper/main.tex#L22612) gives the orders of all level-one characters. For the simultaneous mask test let $C$ be the real numbers in $[0,1]$ having a fractional expansion in base $p$ with digits at most $p-2$. The two infima are
 
 $$
   c_1^-(H)=\sup(C\cap[0,H)),\qquad
